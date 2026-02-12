@@ -1,0 +1,5 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Dark mode is applied via class="dark" on <html> in index.html */
